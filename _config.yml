@@ -1,3 +1,7 @@
 remote_theme: pages-themes/hacker@v0.2.0
 plugins:
 - jekyll-remote-theme
+
+title: Isaac Benitez Cisneros Homepage
+description: Sac state Student - Majoring in Computer Science with a focus on Cybersecurity
+
