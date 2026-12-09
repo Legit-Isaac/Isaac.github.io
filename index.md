@@ -2,6 +2,7 @@
 
 ### Edge API Security Policy Engine
 
+Not my original code, only TODO Methods were done by me. 
 A Java security gateway simulation that decides whether incoming
 requests to internal microservices should be allowed or rejected.
 
@@ -12,6 +13,7 @@ requests to internal microservices should be allowed or rejected.
 
 ### Simulated Routing Controller
 
+Not my original code, only TODO Methods were done by me. 
 A Java networking project that converts changes in network
 topology into updated forwarding tables.
 
@@ -22,6 +24,7 @@ topology into updated forwarding tables.
 
 ### Reliable UDP File Transfer
 
+Not my original code, only TODO Methods were done by me. 
 A Java file transfer project focused on reliable delivery over
 UDP when packets are lost or delayed.
 
@@ -32,6 +35,7 @@ UDP when packets are lost or delayed.
 
 ### Model Access Gateway
 
+Not my original code, only TODO Methods were done by me. 
 A Java gateway that limits how many requests a user can send
 to a language model within a 60-second window.
 
